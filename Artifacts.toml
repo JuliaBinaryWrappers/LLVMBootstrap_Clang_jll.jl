@@ -1,0 +1,66 @@
+[[LLVMBootstrap_Clang]]
+arch = "aarch64"
+git-tree-sha1 = "1744cc93d10a168896cc0f1521c366b05521f786"
+libc = "glibc"
+os = "linux"
+target = "any"
+
+    [[LLVMBootstrap_Clang.download]]
+    sha256 = "9fd31561cf5d438f5b0268da73d90a75a39abecc68d863c09693e7cd791d1468"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_Clang_jll.jl/releases/download/LLVMBootstrap_Clang-v17.0.0/LLVMBootstrap_Clang.v17.0.0.aarch64-linux-gnu-target+any.tar.gz"
+[[LLVMBootstrap_Clang]]
+arch = "x86_64"
+git-tree-sha1 = "22fa829a51c23abc24b74719fd23b2891e4295a6"
+libc = "glibc"
+os = "linux"
+target = "any"
+
+    [[LLVMBootstrap_Clang.download]]
+    sha256 = "7834a66dbc413c1c06e3e87cd88ed1e17baff031a66f8522bf677e4d9ee746be"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_Clang_jll.jl/releases/download/LLVMBootstrap_Clang-v17.0.0/LLVMBootstrap_Clang.v17.0.0.x86_64-linux-gnu-target+any.tar.gz"
+
+[[LLVMBootstrap_Clang-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "db185f78750ac4ffaab11fe05b7e0e34fc5b9154"
+lazy = true
+libc = "glibc"
+os = "linux"
+target = "any"
+
+    [[LLVMBootstrap_Clang-build_log.download]]
+    sha256 = "56a11fd11168732e8e8d646d73bd851a269fb1833c2b951d3d82a1af0a8066cd"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_Clang_jll.jl/releases/download/LLVMBootstrap_Clang-v17.0.0/LLVMBootstrap_Clang-build_log.v17.0.0.aarch64-linux-gnu-target+any.tar.gz"
+[[LLVMBootstrap_Clang-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "870817010df009b76b653078c0d7bdf679ce9efc"
+lazy = true
+libc = "glibc"
+os = "linux"
+target = "any"
+
+    [[LLVMBootstrap_Clang-build_log.download]]
+    sha256 = "a75838c2d781e32f1af7dac6e3071c2fe9eeee8f672e3ea33788a02463a90853"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_Clang_jll.jl/releases/download/LLVMBootstrap_Clang-v17.0.0/LLVMBootstrap_Clang-build_log.v17.0.0.x86_64-linux-gnu-target+any.tar.gz"
+
+[[LLVMBootstrap_Clang-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "30e0e7ffbe680369aff699fc10b33d4048759a4d"
+lazy = true
+libc = "glibc"
+os = "linux"
+target = "any"
+
+    [[LLVMBootstrap_Clang-extract_log.download]]
+    sha256 = "8beb99c507d9a095b2eacb87355d993d8a7eda3a7b7a323f9c00be8e43a82684"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_Clang_jll.jl/releases/download/LLVMBootstrap_Clang-v17.0.0/LLVMBootstrap_Clang-extract_log.v17.0.0.aarch64-linux-gnu-target+any.tar.gz"
+[[LLVMBootstrap_Clang-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "d42c94715294952fa4a66ab6dc9c8c644a211cf9"
+lazy = true
+libc = "glibc"
+os = "linux"
+target = "any"
+
+    [[LLVMBootstrap_Clang-extract_log.download]]
+    sha256 = "4909fcf1a83b4afbb04156ecba828854aced1a965f23574b9cbb2faa918e294f"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMBootstrap_Clang_jll.jl/releases/download/LLVMBootstrap_Clang-v17.0.0/LLVMBootstrap_Clang-extract_log.v17.0.0.x86_64-linux-gnu-target+any.tar.gz"
